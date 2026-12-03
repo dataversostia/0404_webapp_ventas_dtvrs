@@ -1,0 +1,19 @@
+{
+  "id": "/0404_webapp_ventas_dtvrs/",
+  "name": "Reporte de Ventas Dataversos",
+  "short_name": "Ventas",
+  "description": "Dashboard de ventas de la industria de nutracéuticos (datos de demostración)",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#222A35",
+  "theme_color": "#222A35",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
