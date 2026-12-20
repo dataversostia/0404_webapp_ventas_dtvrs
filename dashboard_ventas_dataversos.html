@@ -290,7 +290,8 @@ header.top{
   padding:16px; display:flex; flex-direction:column; gap:8px; position:relative; overflow:hidden;
 }
 .kpi-label{font-family:var(--font-label);font-size:.74rem;text-transform:uppercase;letter-spacing:.05em;color:var(--ink-muted);font-weight:var(--fw-body);}
-.kpi-value{font-size:1.5rem;font-weight:var(--fw-body);letter-spacing:-.01em;}
+/* Cifras de KPI en Bebas Neue (marca v1.7; 56px en el Design System, 2.25rem aquí por la rejilla de 5 columnas) */
+.kpi-value{font-family:"Bebas Neue","Nunito Sans",Impact,sans-serif;font-weight:400;font-stretch:normal;text-transform:uppercase;letter-spacing:.01em;line-height:1;font-size:2.25rem;}
 .kpi-bars{display:flex;flex-direction:column;gap:4px;margin-top:2px;}
 .kpi-bars .bar-row{display:flex;align-items:center;gap:6px;}
 .kpi-bars .bar-tag{font-size:.65rem;font-weight:var(--fw-body);color:var(--ink-muted);width:12px;}
@@ -482,7 +483,7 @@ footer.site{margin-top:40px;padding-top:20px;border-top:1px solid var(--border);
       </div>
       <button type="button" class="btn-install" id="btnInstall" hidden>Instalar app</button>
       <div class="install-help" id="installHelp" hidden>En iPhone o iPad: abre en Safari, toca <b>Compartir</b> y luego <b>Añadir a pantalla de inicio</b>.</div>
-      <div class="updated-badge"><span class="dot-live"></span><span id="updatedBadge"><span class="ub-line">Actualizado <span id="updatedAt">02 dic 2026 21:29</span></span><span class="ub-line">Con datos al <span id="dataAsOf"></span></span></span></div>
+      <div class="updated-badge"><span class="dot-live"></span><span id="updatedBadge"><span class="ub-line">Actualizado <span id="updatedAt">20 dic 2026 11:30</span></span><span class="ub-line">Con datos al <span id="dataAsOf"></span></span></span></div>
     </div>
   </div>
 </header>
